@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+*.local
+stitch_marrina_lunas_doula_website/
+stitch_marrina_lunas_doula_website.zip

@@ -3,14 +3,6 @@ import EditorialImage from '../components/EditorialImage';
 import { HOME_PILLARS, IMAGES, SITE_INFO } from '../data/siteContent';
 
 export default function HomePage() {
-  const scrollToCare = (e) => {
-    e.preventDefault();
-    const el = document.getElementById('care');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <>
       {/* Airy Hero Section */}
@@ -39,13 +31,12 @@ export default function HomePage() {
                 <span>Book a Free Consult</span>
               </Link>
 
-              <a
-                href="#care"
-                onClick={scrollToCare}
+              <Link
+                to="/offerings"
                 className="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-press"
               >
                 How I Support You →
-              </a>
+              </Link>
             </div>
           </div>
 

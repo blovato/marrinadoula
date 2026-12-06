@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import EditorialImage from '../components/EditorialImage';
-import { IMAGES, OFFERING_STAGES, SITE_INFO } from '../data/siteContent';
+import { IMAGES, OFFERING_STAGES } from '../data/siteContent';
 
 export default function OfferingsPage() {
   return (
@@ -75,12 +75,12 @@ export default function OfferingsPage() {
             </p>
 
             <div className="w-full sm:w-auto flex flex-wrap items-center gap-md pt-sm">
-              <a
-                href={`mailto:${SITE_INFO.email}?subject=Custom%20Herbal%20Infused%20Oil%20Inquiry`}
+              <Link
+                to="/connect?interest=oil"
                 className="w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
               >
                 <span>Send an Inquiry</span>
-              </a>
+              </Link>
 
               <Link
                 to="/connect"

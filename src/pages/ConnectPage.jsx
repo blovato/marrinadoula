@@ -1,17 +1,46 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { SITE_INFO, SUPPORT_INTEREST_OPTIONS } from '../data/siteContent';
 
-const INITIAL_FORM = {
-  name: '',
-  email: '',
-  dueDate: '',
-  interest: SUPPORT_INTEREST_OPTIONS[0],
-  message: '',
-};
+const OIL_INTEREST = 'Custom Herbal Infused Oil';
+const OIL_PREFILL_MESSAGE =
+  'Hi Marrina, I’m interested in ordering a custom herbal-infused pregnancy/postpartum oil! Here is the kind of topical herbal support I’m looking for:\n\n';
+
+function getInitialForm(interestParam) {
+  if (interestParam === 'oil' || interestParam === OIL_INTEREST) {
+    return {
+      name: '',
+      email: '',
+      dueDate: '',
+      interest: OIL_INTEREST,
+      message: OIL_PREFILL_MESSAGE,
+    };
+  }
+  return {
+    name: '',
+    email: '',
+    dueDate: '',
+    interest: SUPPORT_INTEREST_OPTIONS[0],
+    message: '',
+  };
+}
 
 export default function ConnectPage() {
-  const [formData, setFormData] = useState(INITIAL_FORM);
+  const [searchParams] = useSearchParams();
+  const interestParam = searchParams.get('interest');
+  const [formData, setFormData] = useState(() => getInitialForm(interestParam));
   const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    if (interestParam === 'oil' || interestParam === OIL_INTEREST) {
+      setFormData((prev) => ({
+        ...prev,
+        interest: OIL_INTEREST,
+        message: prev.message ? prev.message : OIL_PREFILL_MESSAGE,
+      }));
+      setSubmitted(false);
+    }
+  }, [interestParam]);
 
   const handleChange = (field) => (event) => {
     setFormData((prev) => ({ ...prev, [field]: event.target.value }));

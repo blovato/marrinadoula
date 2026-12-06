@@ -2,7 +2,7 @@
 
 **Live site:** [blovato.github.io/marrinadoula](https://blovato.github.io/marrinadoula/)
 
-Static React + Vite + Tailwind CSS website built from the Stitch editorial design (`stitch_marrina_lunas_doula_website.zip`).
+Static multi-page HTML website built with Vite and Tailwind CSS from the Stitch editorial design (`stitch_marrina_lunas_doula_website.zip`). Each page is a separate HTML document with its own title, description, and canonical URL.
 
 ## Local Development
 
@@ -18,15 +18,15 @@ npm run build
 npm run preview
 ```
 
-The production static bundle is emitted to `dist/` with relative asset paths (`base: './'`) and hash-based routing (`HashRouter`), so it works from any static host or subpath.
+The production static bundle is emitted to `dist/` with relative asset paths (`base: './'`). It contains `index.html`, `offerings.html`, `testimonials.html`, and `connect.html`, so each page can be crawled and opened directly on static hosts such as GitHub Pages.
 
 ## Contact Form
 
-The contact form sends inquiries through Web3Forms. Its access key is configured in `src/pages/ConnectPage.jsx`; Web3Forms access keys are designed to be used in client-side forms.
+The contact form sends inquiries through Web3Forms using the access key included in `connect.html`. Web3Forms access keys are designed to be used in client-side forms.
 
 ## Images
 
-- `public/images/headshot.jpeg` and `public/images/bottle.jpg` are bundled locally and referenced in `src/data/siteContent.js`.
+- Images are stored in `public/images/` and included in the static build.
 
 ## GitHub Pages & Custom Domain (Wix DNS)
 

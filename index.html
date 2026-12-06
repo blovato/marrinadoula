@@ -4,30 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Marrina Lunas — Doula &amp; Maternal Care</title>
-    <meta
-      name="description"
-      content="Birth and postpartum doula care, certified lactation support, and custom herbal infused oils serving families across Lake &amp; Mendocino County."
-    />
+    <meta name="description" content="Birth and postpartum doula care, certified lactation support, and custom herbal infused oils serving families across Lake &amp; Mendocino County." />
     <link rel="canonical" href="https://marrinadoula.com/" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-
-    <!-- Open Graph / Social Previews -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://marrinadoula.com/" />
     <meta property="og:title" content="Marrina Lunas — Birth &amp; Postpartum Doula Care" />
-    <meta
-      property="og:description"
-      content="Birth and postpartum doula care with a B.S. in Nutrition and Certified Lactation Specialist support, serving families across Lake &amp; Mendocino County."
-    />
+    <meta property="og:description" content="Birth and postpartum doula care with nutrition and certified lactation support, serving families across Lake &amp; Mendocino County." />
     <meta property="og:image" content="https://marrinadoula.com/images/headshot.jpeg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Marrina Lunas — Birth &amp; Postpartum Doula Care" />
-    <meta
-      name="twitter:description"
-      content="Birth and postpartum doula care, certified lactation support, and custom herbal infused oils in Lake &amp; Mendocino County."
-    />
+    <meta name="twitter:description" content="Birth and postpartum doula care, certified lactation support, and custom herbal infused oils in Lake &amp; Mendocino County." />
     <meta name="twitter:image" content="https://marrinadoula.com/images/headshot.jpeg" />
-
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -44,16 +32,94 @@
         "sameAs": ["https://www.instagram.com/marrina.doula/"]
       }
     </script>
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:ital,wght@0,400;0,700;1,400&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/index.css" />
   </head>
   <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary selection:text-charcoal-ink">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <header class="sticky top-0 md:static z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-5xl mx-auto px-lg lg:px-xl py-md md:py-lg flex items-center justify-between gap-sm md:gap-lg">
+        <a href="./" class="font-headline italic text-headline-md text-light-on-surface hover:text-light-primary transition-colors duration-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">Marrina Lunas</a>
+        <div class="hidden md:flex items-center gap-xl">
+          <nav aria-label="Primary" class="flex items-center gap-xl">
+            <a href="./testimonials.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press">Testimonials</a>
+            <a href="./offerings.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press">Offerings</a>
+          </nav>
+          <a href="./connect.html" class="whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"><span>Let’s Connect</span></a>
+        </div>
+        <button type="button" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <svg data-menu-icon="open" viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg data-menu-icon="close" viewBox="0 0 24 24" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-lg py-md flex flex-col gap-md">
+        <a href="./" aria-current="page" class="font-label text-label-lg text-light-primary">Home</a>
+        <a href="./testimonials.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-press">Testimonials</a>
+        <a href="./offerings.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-press">Offerings</a>
+        <a href="./connect.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-press">Let’s Connect</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="max-w-5xl mx-auto px-lg lg:px-xl py-xl lg:py-3xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg lg:gap-2xl items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-md lg:gap-lg">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest">Lake &amp; Mendocino County</span>
+            <h1 class="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">Birth &amp; Postpartum <span class="italic">Doula Care</span></h1>
+            <p class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Hi, I’m Marrina Lunas—a birth and postpartum doula with a B.S. in Nutrition and certification in lactation support. I’m here to help you feel steady, nourished, and cared for through every stage of motherhood.</p>
+            <div class="w-full sm:w-auto flex flex-wrap items-center gap-md lg:gap-lg pt-sm">
+              <a href="./connect.html" class="w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"><span>Book a Free Consult</span></a>
+              <a href="./offerings.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-press">How I Support You →</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <img src="./images/headshot.jpeg" alt="Portrait of Marrina Lunas smiling outdoors in warm natural light" class="w-full h-auto object-cover object-top rounded-md" />
+          </div>
+        </div>
+      </section>
+
+      <section id="care" class="bg-light-surface-container-low border-y border-light-outline-variant py-xl lg:py-3xl">
+        <div class="max-w-5xl mx-auto px-lg lg:px-xl flex flex-col gap-xl lg:gap-2xl">
+          <blockquote class="font-headline italic text-headline-lg-mobile lg:text-headline-lg text-light-on-surface max-w-3xl text-balance">“I believe every mama deserves to feel empowered, nurtured, and cared for during this vulnerable and sacred time.”</blockquote>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-lg md:gap-xl pt-md md:pt-lg border-t border-light-outline-variant">
+            <article class="flex flex-col gap-xs md:gap-sm"><span class="font-label text-label-sm uppercase text-light-primary tracking-widest">01 · Prenatal</span><h2 class="font-title text-title-lg text-light-on-surface">Preparation &amp; Nutrition</h2><p class="font-body text-body-md text-light-on-surface-variant text-pretty">Calm birth planning and practical nutrition guidance so you feel grounded before labor begins.</p></article>
+            <article class="flex flex-col gap-xs md:gap-sm"><span class="font-label text-label-sm uppercase text-light-primary tracking-widest">02 · Birth</span><h2 class="font-title text-title-lg text-light-on-surface">Labor Comfort</h2><p class="font-body text-body-md text-light-on-surface-variant text-pretty">Continuous, steady presence and hands-on comfort measures throughout your labor and delivery.</p></article>
+            <article class="flex flex-col gap-xs md:gap-sm"><span class="font-label text-label-sm uppercase text-light-primary tracking-widest">03 · Postpartum</span><h2 class="font-title text-title-lg text-light-on-surface">Fourth Trimester &amp; Lactation</h2><p class="font-body text-body-md text-light-on-surface-variant text-pretty">Gentle in-home care, baby soothing, and certified lactation support. Often covered by health insurance.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="offerings" class="max-w-5xl mx-auto px-lg lg:px-xl py-xl lg:py-3xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg lg:gap-2xl items-center">
+          <div class="lg:col-span-5"><img src="./images/bottle.jpg" alt="Hand holding a frosted pump bottle of Marrina’s custom herbal-infused pregnancy and postpartum oil" class="w-full h-auto object-cover rounded-md" /></div>
+          <div class="lg:col-span-7 flex flex-col items-start gap-sm md:gap-md">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest">Botanical Offering</span>
+            <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">Custom Herbal Infused Oil</h2>
+            <p class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">I’ve been crafting botanical herbal oil infusions for years for pregnancy and postpartum self-care. Choose from high-quality oils and medicinal herbs, and I will create a custom batch just for you.</p>
+            <a href="./connect.html?interest=oil" class="mt-xs md:mt-sm w-full sm:w-auto inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"><span>Inquire About Custom Oil</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="bg-light-secondary-container border-y border-light-outline-variant py-xl lg:py-3xl">
+        <div class="max-w-3xl mx-auto px-lg md:text-center flex flex-col md:items-center gap-md md:gap-lg">
+          <span class="font-label text-label-sm uppercase text-light-primary tracking-widest">Kind Words</span>
+          <blockquote class="font-headline italic text-headline-md text-light-on-surface text-pretty">“Marrina gently reminded me that I didn’t have to lose myself in motherhood. Her presence brought calm to the storm, and her support made space for me to breathe, reflect, and recover.”</blockquote>
+          <p class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">— SM, Postpartum Doula Client</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="connect-footer" class="bg-light-surface py-xl md:py-2xl">
+      <div class="max-w-5xl mx-auto px-lg lg:px-xl flex flex-col md:flex-row md:items-center justify-between gap-md md:gap-lg">
+        <div class="flex flex-col gap-xs"><a href="./connect.html" class="font-headline italic text-headline-md text-light-on-surface hover:text-light-primary transition-colors duration-press w-fit">Let’s Connect</a><p class="font-body text-body-md text-light-on-surface-variant">Serving families across Lake &amp; Mendocino County</p></div>
+        <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-sm sm:gap-lg">
+          <a href="mailto:marrinadoula@gmail.com" class="inline-flex items-center gap-sm font-body text-body-md leading-5 text-light-primary hover:underline"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0 translate-y-px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>marrinadoula@gmail.com</a>
+          <a href="https://www.instagram.com/marrina.doula/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-sm font-body text-body-md leading-5 text-light-primary hover:underline"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 shrink-0 translate-y-px"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>@marrina.doula</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="./src/site.js"></script>
   </body>
 </html>

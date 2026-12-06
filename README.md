@@ -18,10 +18,9 @@ npm run preview
 
 The production static bundle is emitted to `dist/` with relative asset paths (`base: './'`) and hash-based routing (`HashRouter`), so it works from any static host or subpath.
 
-## Images Note
+## Images
 
-- `public/images/headshot.jpeg` and `public/images/bottle.jpg` are wired into `src/data/siteContent.js`.
-- The third image (`chamomileTable` on the Resources page) still points to the Stitch Google AIDA URL, which requires an authenticated Google session. Add a local photo in `public/images/` and update `IMAGES.chamomileTable.src` in `src/data/siteContent.js` before publishing live.
+- `public/images/headshot.jpeg` and `public/images/bottle.jpg` are bundled locally and referenced in `src/data/siteContent.js`.
 
 ## GitHub Pages & Custom Domain (Wix DNS)
 

@@ -5,7 +5,7 @@ const ROUTE_TITLES = {
   '/': 'Marrina Lunas — Doula & Maternal Care',
   '/offerings': 'Offerings & Care — Marrina Lunas',
   '/testimonials': 'Client Testimonials — Marrina Lunas',
-  '/resources': 'Resources & Connect — Marrina Lunas',
+  '/connect': 'Let’s Connect — Marrina Lunas',
 };
 
 export default function ScrollManager() {

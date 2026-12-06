@@ -15,10 +15,6 @@ export const IMAGES = {
     src: './images/bottle.jpg',
     alt: "Hand holding a frosted pump bottle of Marrina's custom herbal-infused pregnancy and postpartum oil",
   },
-  chamomileTable: {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrBgETf4_z5dtasHbO6Xh2Sq4KPsWjDso0p3FDLdCL_C26FtyJVJib6hn_nj5RH1ayJa1jIQubrWRL1MIgO7IK3YFYbhVD8-N3LxlxfgxtpOQkC7iw11KzqRje8iHtSH9IMz5ijBDDzRvIfj1cHc4ORTRwixg_hIzaolnOROJp_BOynovkVWJ118Jm4P_Y0xW1uGpVgSfiWJLLMzb6bleuWkzrMdWegB0RzzryfcrLPKfkWrGuqOnmCAnfs8gMCe1aL8',
-    alt: 'Sunlit wooden table with a ceramic tea mug, linen cloth, and dried chamomile herbs',
-  },
 };
 
 export const HOME_PILLARS = [

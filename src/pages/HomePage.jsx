@@ -33,7 +33,7 @@ export default function HomePage() {
 
             <div className="w-full sm:w-auto flex flex-wrap items-center gap-md lg:gap-lg pt-sm">
               <Link
-                to="/resources#connect"
+                to="/connect"
                 className="w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
               >
                 <span>Book a Free Consult</span>

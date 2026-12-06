@@ -83,7 +83,7 @@ export default function OfferingsPage() {
               </a>
 
               <Link
-                to="/resources#connect"
+                to="/connect"
                 className="w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
               >
                 <span>Book Doula Consult</span>

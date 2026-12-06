@@ -2,9 +2,9 @@ import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Footer from './components/Footer';
 import Header from './components/Header';
 import ScrollManager from './components/ScrollManager';
+import ConnectPage from './pages/ConnectPage';
 import HomePage from './pages/HomePage';
 import OfferingsPage from './pages/OfferingsPage';
-import ResourcesPage from './pages/ResourcesPage';
 import TestimonialsPage from './pages/TestimonialsPage';
 
 function Layout() {
@@ -15,12 +15,12 @@ function Layout() {
     <div className="min-h-screen flex flex-col">
       <ScrollManager />
       <Header />
-      <main className="flex-1">
+      <main className="flex-1 flex flex-col">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/offerings" element={<OfferingsPage />} />
           <Route path="/testimonials" element={<TestimonialsPage />} />
-          <Route path="/resources" element={<ResourcesPage />} />
+          <Route path="/connect" element={<ConnectPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </main>

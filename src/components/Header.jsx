@@ -2,11 +2,15 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { SITE_INFO } from '../data/siteContent';
 
-const NAV_ITEMS = [
-  { to: '/', label: 'Home', mobileLabel: 'Home', end: true },
-  { to: '/offerings', label: 'Offerings', mobileLabel: 'Offerings' },
-  { to: '/testimonials', label: 'Testimonials', mobileLabel: 'Testimonials' },
-  { to: '/resources', label: 'Resources', mobileLabel: 'Resources & Connect' },
+const DESKTOP_NAV_ITEMS = [
+  { to: '/', label: 'Home', end: true },
+  { to: '/offerings', label: 'Offerings' },
+  { to: '/testimonials', label: 'Testimonials' },
+];
+
+const MOBILE_NAV_ITEMS = [
+  ...DESKTOP_NAV_ITEMS,
+  { to: '/connect', label: 'Let’s Connect' },
 ];
 
 export default function Header() {
@@ -28,7 +32,7 @@ export default function Header() {
         </Link>
 
         <nav aria-label="Primary" className="hidden md:flex items-center gap-xl">
-          {NAV_ITEMS.map((item) => (
+          {DESKTOP_NAV_ITEMS.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
@@ -45,7 +49,7 @@ export default function Header() {
         </nav>
 
         <Link
-          to="/resources#connect"
+          to="/connect"
           className="hidden md:inline-flex whitespace-nowrap shrink-0 items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
         >
           <span>Let’s Connect</span>
@@ -77,7 +81,7 @@ export default function Header() {
           aria-label="Mobile Navigation"
           className="md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-lg py-md flex flex-col gap-md"
         >
-          {NAV_ITEMS.map((item) => (
+          {MOBILE_NAV_ITEMS.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
@@ -88,7 +92,7 @@ export default function Header() {
                   : 'font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-press'
               }
             >
-              {item.mobileLabel}
+              {item.label}
             </NavLink>
           ))}
         </nav>

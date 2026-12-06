@@ -74,21 +74,12 @@ export default function OfferingsPage() {
               then create a batch just for you and send it your way.
             </p>
 
-            <div className="w-full sm:w-auto flex flex-wrap items-center gap-md pt-sm">
-              <Link
-                to="/connect?interest=oil"
-                className="w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
-              >
-                <span>Send an Inquiry</span>
-              </Link>
-
-              <Link
-                to="/connect"
-                className="w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
-              >
-                <span>Book Doula Consult</span>
-              </Link>
-            </div>
+            <Link
+              to="/connect?interest=oil"
+              className="mt-xs md:mt-sm w-full sm:w-auto whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+            >
+              <span>Inquire About Custom Oil</span>
+            </Link>
           </div>
         </div>
       </section>

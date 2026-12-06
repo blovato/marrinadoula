@@ -20,7 +20,7 @@ export default function TestimonialsPage() {
           </div>
           <div className="md:col-span-5">
             <img
-              src="/images/flower.jpg"
+              src="./images/flower.jpg"
               alt="Flower in soft natural light"
               className="w-full aspect-square object-cover rounded-md"
             />

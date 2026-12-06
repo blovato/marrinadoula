@@ -3,12 +3,12 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { SITE_INFO } from '../data/siteContent';
 
 const DESKTOP_NAV_ITEMS = [
-  { to: '/', label: 'Home', end: true },
   { to: '/offerings', label: 'Offerings' },
   { to: '/testimonials', label: 'Testimonials' },
 ];
 
 const MOBILE_NAV_ITEMS = [
+  { to: '/', label: 'Home', end: true },
   ...DESKTOP_NAV_ITEMS,
   { to: '/connect', label: 'Let’s Connect' },
 ];

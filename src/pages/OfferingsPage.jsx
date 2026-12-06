@@ -7,17 +7,26 @@ export default function OfferingsPage() {
     <>
       {/* Page Intro */}
       <section className="max-w-5xl mx-auto px-lg lg:px-xl pt-xl md:pt-2xl pb-xl">
-        <div className="max-w-2xl flex flex-col gap-md">
-          <span className="font-label text-label-sm uppercase text-light-primary tracking-widest">
-            Offerings &amp; Support
-          </span>
-          <h1 className="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">
-            Care tailored to your <span className="italic">pregnancy &amp; postpartum</span>
-          </h1>
-          <p className="font-body text-body-md lg:text-body-lg text-light-on-surface-variant text-pretty">
-            From prenatal planning and labor comfort to in-home postpartum support and custom herbal
-            infusions, every offering is shaped around what your family needs most.
-          </p>
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-lg md:gap-2xl items-center">
+          <div className="md:col-span-7 flex flex-col gap-md">
+            <span className="font-label text-label-sm uppercase text-light-primary tracking-widest">
+              Offerings &amp; Support
+            </span>
+            <h1 className="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">
+              Care tailored to your <span className="italic">pregnancy &amp; postpartum</span>
+            </h1>
+            <p className="font-body text-body-md lg:text-body-lg text-light-on-surface-variant text-pretty">
+              From prenatal planning and labor comfort to in-home postpartum support and custom herbal
+              infusions, every offering is shaped around what your family needs most.
+            </p>
+          </div>
+          <div className="md:col-span-5">
+            <img
+              src="/images/ocean-1.jpg"
+              alt="Ocean waves beneath a bright open sky"
+              className="w-full aspect-[3/2] object-cover rounded-md"
+            />
+          </div>
         </div>
       </section>
 

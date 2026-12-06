@@ -26,34 +26,36 @@ export default function Header() {
       <div className="max-w-5xl mx-auto px-lg lg:px-xl py-md md:py-lg flex items-center justify-between gap-sm md:gap-lg">
         <Link
           to="/"
-          className="font-headline italic text-headline-md text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm"
+          className="font-headline italic text-headline-md text-light-on-surface hover:text-light-primary transition-colors duration-press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm"
         >
           {SITE_INFO.brandName}
         </Link>
 
-        <nav aria-label="Primary" className="hidden md:flex items-center gap-xl">
-          {DESKTOP_NAV_ITEMS.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              className={({ isActive }) =>
-                isActive
-                  ? 'font-label text-label-lg text-light-primary border-b border-light-primary pb-xs'
-                  : 'font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press'
-              }
-            >
-              {item.label}
-            </NavLink>
-          ))}
-        </nav>
+        <div className="hidden md:flex items-center gap-xl">
+          <nav aria-label="Primary" className="flex items-center gap-xl">
+            {DESKTOP_NAV_ITEMS.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                className={({ isActive }) =>
+                  isActive
+                    ? 'font-label text-label-lg text-light-primary border-b border-light-primary pb-xs'
+                    : 'font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-press'
+                }
+              >
+                {item.label}
+              </NavLink>
+            ))}
+          </nav>
 
-        <Link
-          to="/connect"
-          className="hidden md:inline-flex whitespace-nowrap shrink-0 items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
-        >
-          <span>Let’s Connect</span>
-        </Link>
+          <Link
+            to="/connect"
+            className="whitespace-nowrap shrink-0 inline-flex items-center justify-center bg-light-primary text-light-on-primary rounded-full px-lg py-sm font-label text-label-lg transition-colors duration-press ease-press hover:bg-terracotta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+          >
+            <span>Let’s Connect</span>
+          </Link>
+        </div>
 
         <button
           type="button"

@@ -3,8 +3,8 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { SITE_INFO } from '../data/siteContent';
 
 const DESKTOP_NAV_ITEMS = [
-  { to: '/offerings', label: 'Offerings' },
   { to: '/testimonials', label: 'Testimonials' },
+  { to: '/offerings', label: 'Offerings' },
 ];
 
 const MOBILE_NAV_ITEMS = [
